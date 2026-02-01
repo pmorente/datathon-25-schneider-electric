@@ -1,0 +1,144 @@
+{
+  "query": "What happens if I increase cust_contracts by 20 percent and cust_hitrate by 15 percent?",
+  "dictionary_perturbed_features": {
+    "cust_contracts": 20,
+    "cust_hitrate": 15
+  },
+  "changed_tuples": [
+    {
+      "index": 5,
+      "original_prediction": 0,
+      "perturbed_prediction": 1,
+      "original_confidence": 0.35,
+      "perturbed_confidence": 0.68,
+      "original_features": {
+        "product_A_sold_in_the_past": -0.25992,
+        "product_B_sold_in_the_past": -0.34794,
+        "product_A_recommended": -0.1097,
+        "product_A": -0.0891,
+        "product_C": -0.02372,
+        "product_D": -0.04247,
+        "cust_hitrate": 0.12643,
+        "cust_interactions": 0.30731,
+        "cust_contracts": -0.34997,
+        "opp_month": -1.41464,
+        "opp_old": -0.28185,
+        "competitor_Z": 0,
+        "competitor_X": 0,
+        "competitor_Y": 0,
+        "cust_in_iberia": 1
+      },
+      "perturbed_features": {
+        "product_A_sold_in_the_past": -0.25992,
+        "product_B_sold_in_the_past": -0.34794,
+        "product_A_recommended": -0.1097,
+        "product_A": -0.0891,
+        "product_C": -0.02372,
+        "product_D": -0.04247,
+        "cust_hitrate": 0.14539,
+        "cust_interactions": 0.30731,
+        "cust_contracts": -0.27998,
+        "opp_month": -1.41464,
+        "opp_old": -0.28185,
+        "competitor_Z": 0,
+        "competitor_X": 0,
+        "competitor_Y": 0,
+        "cust_in_iberia": 1
+      },
+      "original_shap": {
+        "shap_values_class_0": [0.0012, -0.0008, 0.0005, -0.0003, 0.0001, -0.0002, -0.0025, 0.0018, -0.0032, 0.0009, -0.0004, 0.0, 0.0, 0.0, 0.0006],
+        "shap_values_class_1": [0.0015, -0.0010, 0.0007, -0.0004, 0.0002, -0.0003, 0.0031, 0.0022, -0.0038, 0.0011, -0.0005, 0.0, 0.0, 0.0, 0.0008],
+        "feature_names": [
+          "product_A_sold_in_the_past",
+          "product_B_sold_in_the_past",
+          "product_A_recommended",
+          "product_A",
+          "product_C",
+          "product_D",
+          "cust_hitrate",
+          "cust_interactions",
+          "cust_contracts",
+          "opp_month",
+          "opp_old",
+          "competitor_Z",
+          "competitor_X",
+          "competitor_Y",
+          "cust_in_iberia"
+        ],
+        "prediction": 0,
+        "prediction_proba": {
+          "class_0": 0.65,
+          "class_1": 0.35
+        },
+        "feature_contributions_percentage": {
+          "product_A_sold_in_the_past": 10.6,
+          "product_B_sold_in_the_past": 7.1,
+          "product_A_recommended": 5.0,
+          "product_A": 2.8,
+          "product_C": 1.4,
+          "product_D": 2.1,
+          "cust_hitrate": 22.1,
+          "cust_interactions": 15.6,
+          "cust_contracts": 28.5,
+          "opp_month": 7.8,
+          "opp_old": 3.5,
+          "competitor_Z": 0.0,
+          "competitor_X": 0.0,
+          "competitor_Y": 0.0,
+          "cust_in_iberia": 5.7
+        }
+      },
+      "perturbed_shap": {
+        "shap_values_class_0": [0.0012, -0.0008, 0.0005, -0.0003, 0.0001, -0.0002, 0.0028, 0.0018, -0.0021, 0.0009, -0.0004, 0.0, 0.0, 0.0, 0.0006],
+        "shap_values_class_1": [0.0015, -0.0010, 0.0007, -0.0004, 0.0002, -0.0003, 0.0035, 0.0022, -0.0025, 0.0011, -0.0005, 0.0, 0.0, 0.0, 0.0008],
+        "feature_names": [
+          "product_A_sold_in_the_past",
+          "product_B_sold_in_the_past",
+          "product_A_recommended",
+          "product_A",
+          "product_C",
+          "product_D",
+          "cust_hitrate",
+          "cust_interactions",
+          "cust_contracts",
+          "opp_month",
+          "opp_old",
+          "competitor_Z",
+          "competitor_X",
+          "competitor_Y",
+          "cust_in_iberia"
+        ],
+        "prediction": 1,
+        "prediction_proba": {
+          "class_0": 0.32,
+          "class_1": 0.68
+        },
+        "feature_contributions_percentage": {
+          "product_A_sold_in_the_past": 10.6,
+          "product_B_sold_in_the_past": 7.1,
+          "product_A_recommended": 5.0,
+          "product_A": 2.8,
+          "product_C": 1.4,
+          "product_D": 2.1,
+          "cust_hitrate": 24.8,
+          "cust_interactions": 15.6,
+          "cust_contracts": 17.7,
+          "opp_month": 7.8,
+          "opp_old": 3.5,
+          "competitor_Z": 0.0,
+          "competitor_X": 0.0,
+          "competitor_Y": 0.0,
+          "cust_in_iberia": 5.7
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_analyzed": 100,
+    "total_changed": 45,
+    "improved": 30,
+    "worsened": 15
+  },
+  "gemini_analysis": "Based on the analysis of 100 opportunities with modified features (cust_contracts increased by 20%, cust_hitrate increased by 15%), the following insights emerge:\n\n**Impact Summary:**\n- 45 out of 100 opportunities (45%) changed their prediction outcome\n- 30 opportunities improved (changed from failure to success)\n- 15 opportunities worsened (changed from success to failure)\n\n**Key Observations:**\n1. The increase in cust_contracts and cust_hitrate has a positive net effect, with more opportunities improving than worsening.\n2. The changes particularly benefit opportunities that were borderline cases, pushing them over the success threshold.\n3. The feature modifications show that focusing on customer relationship metrics (contracts and hit rate) can significantly impact opportunity success rates.\n\n**Business Recommendations:**\n- Invest in strategies to increase customer contracts and improve customer hit rates\n- Monitor opportunities that worsened to understand edge cases\n- Consider these feature improvements as part of a broader customer relationship management strategy."
+}
+
